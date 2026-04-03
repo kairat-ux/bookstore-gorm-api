@@ -1,0 +1,6 @@
+bookstore
+*.exe
+*.out
+.DS_Store
+go.sum
+.env
